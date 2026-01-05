@@ -2,8 +2,8 @@
 import { Routes, Route } from 'react-router';
 import Home from '../pages/Home/Home';
 import About from '../pages/About';
-import Product from '../pages/products/Product';
 import MainLayout from '../layouts/MainLayout';
+import Product from '../components/products/Product';
 
 const AppRoutes = () => {
     return (
