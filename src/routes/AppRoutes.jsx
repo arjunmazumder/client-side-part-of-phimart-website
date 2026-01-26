@@ -11,8 +11,9 @@ const AppRoutes = () => {
           
               <Route element={<MainLayout />}>
                 <Route index element={<Home />}></Route>
-                <Route path='products' element={<Product />}></Route>
-                <Route path='about' element={<About />}></Route>
+                
+                {/* <Route path='products' element={<Product />}></Route>
+                <Route path='about' element={<About />}></Route> */}
               </Route>
 
         </Routes>

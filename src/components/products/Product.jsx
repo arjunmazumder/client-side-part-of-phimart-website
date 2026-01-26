@@ -1,4 +1,3 @@
-import axios from "axios";
 import React, { useEffect, useState } from "react";
 import ProductIems from "./ProductIems";
 import { Swiper, SwiperSlide } from "swiper/react";
