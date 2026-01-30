@@ -8,11 +8,10 @@ import productsAPI from "../../services/apiClient";
 const Product = () => {
 
   const [products, setproducts] = useState([]);
-  const [isLoading, setLoading] = useState(false);
+  const [isLoading, setLoading] = useState(true);
   const [error, setError] = useState("")
 
   useEffect(() => {
-    setLoading(true);
     productsAPI
       .get("/products/")
       .then((res) => setproducts(res.data.results))
