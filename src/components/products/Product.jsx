@@ -3,7 +3,7 @@ import ProductIems from "./ProductIems";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation } from "swiper/modules";
 import ErrorAlert from "../ErrorAlert";
-import productsAPI from "../../services/apiClient";
+import productsAPI from "../../services/api-client";
 
 const Product = () => {
 
