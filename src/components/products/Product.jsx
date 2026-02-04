@@ -3,16 +3,15 @@ import ProductIems from "./ProductIems";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation } from "swiper/modules";
 import ErrorAlert from "../ErrorAlert";
-import productsAPI from "../../services/apiClient";
+import productsAPI from "../../services/api-client";
 
 const Product = () => {
 
   const [products, setproducts] = useState([]);
-  const [isLoading, setLoading] = useState(false);
+  const [isLoading, setLoading] = useState(true);
   const [error, setError] = useState("")
 
   useEffect(() => {
-    setLoading(true);
     productsAPI
       .get("/products/")
       .then((res) => setproducts(res.data.results))
