@@ -16,7 +16,7 @@ const FilterSection = ({
         <label className="block text-sm font-medium text-gray-700 mb-2">
           Price Range
         </label>
-        {/* Min Range  */}
+       
         <div className="flex items-center space-x-4">
           <input
             type="number"
