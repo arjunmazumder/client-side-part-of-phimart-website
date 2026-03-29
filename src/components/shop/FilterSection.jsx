@@ -36,7 +36,7 @@ const FilterSection = ({
             className="w-full"
           />
         </div>
-        {/* Max Range  */}
+      
         <div className="flex items-center space-x-4">
           <input
             type="number"
